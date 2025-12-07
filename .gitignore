@@ -1,0 +1,14 @@
+# 不要上传环境变量
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node / 前端（如果以后也放在这个仓库里）
+node_modules/
+
+# 其他不需要的
+.DS_Store
